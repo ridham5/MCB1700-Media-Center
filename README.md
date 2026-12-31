@@ -231,4 +231,4 @@ C (C89), Keil µVision 5 and the ARM compiler, CMSIS; GCC, Make and GitHub Actio
 
 ---
 
-Built for COE718 Embedded Systems Design at Toronto Metropolitan University by **Ridham Aggarwal**.
+Built by **Ridham Aggarwal** at Toronto Metropolitan University.
